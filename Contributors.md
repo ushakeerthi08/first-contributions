@@ -10088,6 +10088,7 @@ Learning
 -[loyiso](http://github.com/loyisoqubuta-oss) " first time doing this "
 [nehal8448](https://github.com/nehal8448) - wish me luck for my developer journey.
 - [Sudiksha](https://github.com/MAVERICK0707-TECH)-my first contribution. 
+[usha keerthi](https://github.com/ushakeerthi08)
 - [Ansh Gupta](https://github.com/anshg25067-creator) - Hi, this is my first contribution.
 - [Davi Schelesky](https://github.com/davi-schelesky)
 * [James B](https://github.com/Cursader) - First contribution! :> let's work towards a better world
